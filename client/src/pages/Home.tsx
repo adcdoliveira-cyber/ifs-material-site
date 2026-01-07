@@ -166,6 +166,79 @@ A validação é fundamental para o processo de cura:
 **Busca de Apoio**: Não hesite em buscar apoio profissional quando necessário, especialmente ao lidar com Exilados que carregam traumas profundos.
   `;
 
+  const estudosCasoContent = `
+## Estudos de Caso: Aplicação Prática do IFS
+
+Estes estudos de caso ilustram como o modelo IFS pode ser aplicado em situações clínicas reais, mostrando o processo de identificação de Partes, construção de segurança e cura de Exilados.
+
+### Caso 1: A Perfeccionista com Ansiedade Crônica
+
+**Apresentação do Cliente:**
+Mariana, 32 anos, procura terapia relatando ansiedade crônica, insônia e sensação constante de inadequação. Ela trabalha como executiva e relata que nunca consegue relaxar, sempre encontrando algo que precisa ser melhorado.
+
+**Identificação das Partes:**
+- **Gerente Perfeccionista**: Mantém Mariana em constante vigilância, exigindo excelência em tudo. Tem medo de que se ela relaxar, algo importante será negligenciado.
+- **Bombeiro Compulsivo**: Quando a ansiedade fica insuportável, a Parte a leva a compras impulsivas ou consumo excessivo de álcool para aliviar a tensão.
+- **Exilado Ferido**: Uma Parte jovem que carrega a crença de que ela só é valiosa se for perfeita, originária de críticas paternas na infância.
+
+**Processo Terapêutico:**
+1. **Grounding e Segurança**: Iniciamos com exercícios de respiração consciente para que Mariana pudesse acessar o Self.
+2. **Diálogo com o Gerente**: Mariana reconheceu a intenção positiva do Gerente (protegê-la de rejeição) e começou a dialogar com ele.
+3. **Unburdening do Exilado**: Após construir confiança com o Gerente, Mariana pôde se aproximar do Exilado e reconhecer que sua intenção positiva não era ser perfeita, mas ser amada.
+4. **Integração**: O Gerente concordou em relaxar um pouco, permitindo que Mariana desfrutasse de momentos de descanso sem culpa.
+
+**Resultado:**
+Mariana relata melhora significativa na ansiedade, conseguindo dormir melhor e tendo momentos de genuína alegria. O Gerente agora trabalha com o Self em vez de contra ele.
+
+### Caso 2: O Homem com Raiva Explosiva
+
+**Apresentação do Cliente:**
+Carlos, 45 anos, é encaminhado para terapia após um episódio de raiva no trabalho. Ele relata dificuldade em controlar explosões emocionais, especialmente quando se sente desrespeitado.
+
+**Identificação das Partes:**
+- **Gerente Vigilante**: Monitora constantemente por sinais de desrespeito e injustiça, mantendo Carlos em estado de alerta.
+- **Bombeiro Explosivo**: Quando o Gerente detecta uma ameaça, o Bombeiro explode em raiva, frequentemente prejudicando relacionamentos.
+- **Exilado Humilhado**: Uma Parte que carrega a memória de humilhação vivida na adolescência, quando era constantemente criticado pelo pai.
+
+**Processo Terapêutico:**
+1. **Construindo Confiança**: Carlos inicialmente resistia, mas através de exercícios de unblending, começou a observar a raiva como uma Parte, não como sua identidade.
+2. **Diálogo com o Bombeiro**: Reconhecemos que o Bombeiro estava tentando protegê-lo da humilhação, mas de forma extrema.
+3. **Acesso ao Exilado**: Com permissão do Bombeiro, Carlos pôde se aproximar do Exilado e reconhecer a dor antiga.
+4. **Reparenting**: O Self de Carlos começou a oferecer ao Exilado a validação e o respeito que nunca recebeu, permitindo que o Bombeiro relaxasse.
+
+**Resultado:**
+Carlos desenvolveu maior consciência de seus gatilhos e consegue agora pausar antes de explodir. Seus relacionamentos melhoraram significativamente.
+
+### Caso 3: A Mulher com Comportamento Compulsivo
+
+**Apresentação do Cliente:**
+Ana, 28 anos, procura terapia por comportamento compulsivo de compras e comer em excesso. Ela relata que esses comportamentos ocorrem principalmente quando se sente sozinha ou rejeitada.
+
+**Identificação das Partes:**
+- **Gerente Controlador**: Tenta manter Ana segura através de planejamento obsessivo e controle de relacionamentos.
+- **Bombeiro Adictivo**: Quando a solidão se torna insuportável, o Bombeiro a leva a compras ou comida para adormecer a dor.
+- **Exilado Abandonado**: Uma Parte que carrega o trauma de abandono vivido na infância, quando seus pais se divorciaram.
+
+**Processo Terapêutico:**
+1. **Identificação do Padrão**: Ana reconheceu que o comportamento compulsivo era uma tentativa de lidar com a dor do Exilado.
+2. **Diálogo com o Bombeiro**: Através de curiosidade e compaixão, Ana pôde agradecer ao Bombeiro por tentar ajudá-la, mas reconhecer que havia formas mais saudáveis.
+3. **Cura do Exilado**: Ana pôde se aproximar do Exilado Abandonado e oferecer a presença e o cuidado que ela sempre desejou.
+4. **Novos Recursos**: O Self de Ana desenvolveu capacidades de auto-cuidado que não envolviam comportamentos compulsivos.
+
+**Resultado:**
+Ana relata diminuição significativa nos comportamentos compulsivos e maior capacidade de estar sozinha sem desconforto extremo. Ela desenvolveu relacionamentos mais saudáveis.
+
+### Lições Aprendidas
+
+Estes casos ilustram princípios-chave do IFS:
+
+1. **Todas as Partes têm Intenção Positiva**: Mesmo comportamentos destrutivos são tentativas de proteção.
+2. **O Acesso ao Self é Fundamental**: Quando o cliente consegue acessar o Self, a cura se torna possível.
+3. **Segurança é Essencial**: Construir confiança com os Protetores antes de abordar Exilados é crucial.
+4. **A Compaixão Transforma**: Quando as Partes se sentem compreendidas e validadas, elas naturalmente relaxam de seus papéis extremos.
+5. **Integração é o Objetivo**: O objetivo não é eliminar Partes, mas harmonizá-las sob a liderança do Self.
+  `;
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-slate-50">
       {/* Header */}
@@ -209,7 +282,7 @@ A validação é fundamental para o processo de cura:
       {/* Main Content */}
       <section className="container py-12">
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
-          <TabsList className="grid w-full grid-cols-4 mb-8">
+          <TabsList className="grid w-full grid-cols-5 mb-8">
             <TabsTrigger value="teoria" className="flex items-center gap-2">
               <BookOpen className="w-4 h-4" />
               <span className="hidden sm:inline">Teoria</span>
@@ -225,6 +298,10 @@ A validação é fundamental para o processo de cura:
             <TabsTrigger value="orientacoes" className="flex items-center gap-2">
               <Lightbulb className="w-4 h-4" />
               <span className="hidden sm:inline">Pós-Prática</span>
+            </TabsTrigger>
+            <TabsTrigger value="casos" className="flex items-center gap-2">
+              <Brain className="w-4 h-4" />
+              <span className="hidden sm:inline">Casos</span>
             </TabsTrigger>
           </TabsList>
 
@@ -284,6 +361,21 @@ A validação é fundamental para o processo de cura:
               </CardHeader>
               <CardContent className="prose prose-sm max-w-none">
                 <Streamdown>{orientacoesContent}</Streamdown>
+              </CardContent>
+            </Card>
+          </TabsContent>
+
+          <TabsContent value="casos" className="space-y-6">
+            <Card className="border-slate-200 shadow-sm">
+              <CardHeader>
+                <CardTitle className="flex items-center gap-2">
+                  <Brain className="w-5 h-5 text-blue-600" />
+                  Estudos de Caso
+                </CardTitle>
+                <CardDescription>Exemplos práticos de aplicação do IFS em situações clínicas reais</CardDescription>
+              </CardHeader>
+              <CardContent className="prose prose-sm max-w-none">
+                <Streamdown>{estudosCasoContent}</Streamdown>
               </CardContent>
             </Card>
           </TabsContent>
