@@ -45,55 +45,166 @@ O objetivo da terapia IFS é ajudar o indivíduo a acessar o Self, que então po
   `;
 
   const exerciciosContent = `
-## Exercícios Práticos de IFS
+## Exercícios Práticos de IFS - Guia Completo
 
 ### 1. Respiração Consciente (Grounding)
 
 **Objetivo**: Ancorar a atenção no momento presente e no corpo.
 
+**Duração**: 5-10 minutos
+
 **Instruções**:
-1. Encontre uma posição confortável
+1. Encontre uma posição confortável, sentado ou deitado
 2. Feche os olhos, se desejar
 3. Inspire profundamente pelo nariz, sentindo o ar preencher os pulmões
 4. Expire lentamente pela boca
 5. Continue por 5-10 minutos, focando na sensação do ar
 
-### 2. Exercício dos 5 Sentidos
+**Variações**: Conte até 4 na inspiração, retenha por 4, expire em 4. Isso regula o sistema nervoso.
+
+### 2. Exercício dos 5 Sentidos (5-4-3-2-1)
 
 **Objetivo**: Trazer a consciência de volta ao ambiente externo e ao presente.
 
+**Duração**: 5-10 minutos
+
 **Instruções**:
-1. Nomeie 5 coisas que pode **ver**
-2. Nomeie 4 coisas que pode **tocar** (e toque uma delas)
-3. Nomeie 3 coisas que pode **ouvir**
-4. Nomeie 2 coisas que pode **cheirar**
-5. Nomeie 1 coisa que pode **saborear**
+1. Nomeie 5 coisas que pode **ver** (descreva cores, formas, texturas)
+2. Nomeie 4 coisas que pode **tocar** (e toque uma delas, sentindo a textura)
+3. Nomeie 3 coisas que pode **ouvir** (sons próximos e distantes)
+4. Nomeie 2 coisas que pode **cheirar** (aromas do ambiente)
+5. Nomeie 1 coisa que pode **saborear** (ou imagine um sabor)
+
+**Explicação**: Este exercício é particularmente eficaz para clientes em dissociação ou pânico, pois engaja todos os sentidos e traz a consciência para o presente imediato.
 
 ### 3. Conectando com as 8 Cs do Self
 
 **Objetivo**: Fortalecer a conexão com as qualidades do Self.
 
+**Duração**: 10-15 minutos
+
 **Instruções**:
 1. Encontre uma posição confortável
-2. Traga a atenção para o centro de seu ser
+2. Traga a atenção para o centro de seu ser, seu coração
 3. Para cada uma das 8 Cs, pergunte-se: "Onde sinto isso em meu corpo?"
-4. Observe como cada qualidade se manifesta
+4. Observe como cada qualidade se manifesta (sensações, cores, temperaturas)
 5. Ao final, permita-se absorver essas qualidades
+6. Anote qual(is) Cs se destacaram mais para você
+
+**Explicação**: Este exercício ajuda o cliente a desenvolver uma relação consciente com o Self e suas qualidades. Muitos clientes descobrem que certas Cs são mais acessíveis que outras, o que oferece informações valiosas sobre seu sistema.
 
 ### 4. Exercício de Unblending (Desblendar)
 
 **Objetivo**: Separar-se de uma Parte para observá-la com curiosidade e compaixão.
 
+**Duração**: 10-15 minutos
+
 **Instruções**:
-1. Identifique uma emoção intensa recente
+1. Identifique uma emoção intensa recente (ansiedade, raiva, tristeza)
 2. Pergunte: "Que Parte de mim está sentindo isso?"
-3. Imagine essa Parte se afastando um pouco
-4. Do lugar do Self, observe a Parte com curiosidade
+3. Imagine essa Parte se afastando um pouco, criando espaço
+4. Do lugar do Self, observe a Parte com curiosidade: "Onde você está? Que aspecto tem?"
 5. Pergunte: "O que você precisa de mim agora?"
+6. Observe como a intensidade da emoção muda quando você se desblendar
+
+**Explicação Detalhada**: O unblending é fundamental no IFS. Quando estamos blended (misturados) com uma Parte, não conseguimos observá-la objetivamente. Estamos identificados com ela, vivenciando suas emoções como se fossem nossas. O unblending cria espaço entre o Self e a Parte, permitindo que você observe a Parte como um observador compassivo. Esta técnica é especialmente útil para clientes que se sentem sobrecarregados por emoções intensas.
+
+### 5. Mapeamento de Partes (Parts Mapping)
+
+**Objetivo**: Criar uma compreensão visual e estruturada do sistema interno.
+
+**Duração**: 20-30 minutos
+
+**Instruções**:
+1. Pegue papel e canetas coloridas
+2. Desenhe ou escreva as diferentes Partes que você identifica
+3. Para cada Parte, explore: nome, idade aparente, localização no corpo, cor ou imagem
+4. Pergunte sobre as relações entre as Partes: quem protege quem? Quem trabalha contra quem?
+5. Identifique os Exilados, Gerentes e Bombeiros
+6. Observe onde o Self está no mapa e como ele se relaciona com as Partes
+
+**Explicação Detalhada**: O mapeamento de Partes oferece uma representação concreta do sistema interno. Muitos clientes encontram valor em visualizar suas Partes desta forma, pois ajuda a normalizar a experiência de ter múltiplas vozes internas. O mapeamento também revela dinâmicas que podem não ser óbvias em conversas verbais, como alianças entre Partes ou conflitos não resolvidos.
+
+### 6. Diálogo Escrito com as Partes (Journaling)
+
+**Objetivo**: Facilitar a comunicação entre o Self e as Partes através da escrita.
+
+**Duração**: 15-20 minutos
+
+**Instruções**:
+1. Escolha uma Parte com a qual deseja dialogar
+2. Escreva uma pergunta do Self para a Parte (ex: "O que você está tentando proteger?")
+3. Coloque a caneta na mão não-dominante e deixe a Parte responder
+4. Continue o diálogo por 10-15 minutos
+5. Releia o diálogo e reflita sobre o que aprendeu
+
+**Explicação Detalhada**: A escrita com a mão não-dominante ajuda a acessar perspectivas diferentes e pode facilitar a expressão de Partes que têm dificuldade em se comunicar verbalmente. Este exercício é particularmente poderoso para clientes que são mais visuais ou que têm dificuldade em acessar o Self através de meditação. O processo de escrita também cria um registro que o cliente pode revisitar.
+
+### 7. Técnica do "Espaço Seguro Interno"
+
+**Objetivo**: Criar um lugar interno onde o cliente pode se sentir seguro durante o trabalho com Partes.
+
+**Duração**: 15-20 minutos
+
+**Instruções**:
+1. Feche os olhos e visualize um lugar onde você se sente completamente seguro
+2. Explore todos os detalhes: cores, sons, aromas, texturas, temperatura
+3. Convide o Self a estar neste espaço
+4. Pergunte se as Partes podem estar presentes aqui também
+5. Use este espaço como ponto de partida para diálogos com Partes
+
+**Explicação Detalhada**: O espaço seguro interno é um recurso essencial, especialmente ao trabalhar com trauma. Ele oferece um contentor para o trabalho emocional intenso e permite que o cliente se sinta protegido enquanto explora Partes vulneráveis. Alguns clientes podem precisar de tempo para desenvolver um espaço seguro robusto antes de fazer trabalho mais profundo.
+
+### 8. Exercício de Reconhecimento de Gatilhos
+
+**Objetivo**: Ajudar o cliente a identificar quais eventos ativam certas Partes.
+
+**Duração**: 15-20 minutos
+
+**Instruções**:
+1. Pense em situações recentes onde teve uma reação emocional forte
+2. Para cada situação, pergunte: "Que Parte foi ativada?"
+3. Explore o gatilho: o que na situação ativou essa Parte?
+4. Pergunte: "O que essa Parte estava tentando proteger você de?"
+5. Crie uma lista de gatilhos e as Partes associadas
+
+**Explicação Detalhada**: Compreender os gatilhos é crucial para o trabalho de IFS. Quando o cliente consegue reconhecer que uma reação forte é uma Parte sendo ativada por um gatilho, ele ganha agência. Em vez de se sentir fora de controle, ele pode começar a trabalhar com a Parte e explorar o que ela está tentando protegê-lo. Este conhecimento é o primeiro passo para a mudança.
+
+### 9. Técnica de Respiração Alternada (Nadi Shodhana)
+
+**Objetivo**: Equilibrar o sistema nervoso e facilitar o acesso ao Self.
+
+**Duração**: 5-10 minutos
+
+**Instruções**:
+1. Sente-se confortavelmente com a coluna reta
+2. Feche a narina direita com o polegar
+3. Inspire pela narina esquerda contando até 4
+4. Feche ambas as narinas e retenha o ar contando até 4
+5. Abra a narina direita e expire contando até 4
+6. Inspire pela narina direita contando até 4
+7. Repita o ciclo 5-10 vezes
+
+**Explicação Detalhada**: Esta técnica de respiração, originária de práticas yogues, é particularmente eficaz para equilibrar o sistema nervoso. Ela ativa ambos os hemisférios cerebrais e pode ajudar clientes que estão muito ativados ou dissociados a retornar a um estado de maior equilíbrio. Muitos clientes acham esta técnica mais acessível que meditação tradicional.
+
+### 10. Exercício de Compaixão Radiante
+
+**Objetivo**: Cultivar compaixão genuína em relação às Partes, especialmente aquelas que causam sofrimento.
+
+**Duração**: 10-15 minutos
+
+**Instruções**:
+1. Identifique uma Parte que causa dificuldade (ex: um Bombeiro que causa comportamentos autodestrutivos)
+2. Reconheça que esta Parte, apesar de seus métodos problemáticos, está tentando ajudar
+3. Coloque a mão no coração e sinta a gratidão por seu esforço
+4. Visualize luz ou calor emanando do seu coração em direção a esta Parte
+5. Mentalmente diga: "Eu vejo você. Eu aprecio seu esforço. Há formas melhores de me ajudar."
+
+**Explicação Detalhada**: A compaixão é o antídoto para a vergonha e a auto-crítica. Quando clientes conseguem sentir compaixão genuína por suas Partes problemáticas, ocorre uma transformação. As Partes se sentem finalmente vistas e apreciadas, o que frequentemente leva a uma disposição natural em mudar seus comportamentos. Este exercício é especialmente poderoso para clientes que têm uma relação adversarial com suas Partes.
   `;
 
   const meditacoesContent = `
-## Meditações Guiadas
+## Meditações Guiadas - Scripts Completos
 
 ### Meditação do Caminho para o Self
 
@@ -136,6 +247,42 @@ Pergunte a ela: 'Qual é a sua intenção positiva para mim? O que você está t
 Agradeça a essa Parte por compartilhar... valide o esforço dela... 'Eu vejo que você está tentando me proteger de algo importante'...
 
 Quando estiver pronto, traga sua atenção de volta à sua respiração e, lentamente, abra os olhos."
+
+### Meditação para Descarregar um Exilado (Unburdening)
+
+**Duração**: 20-30 minutos
+
+Esta meditação guia o processo de descarregar um Exilado de suas cargas emocionais.
+
+**Script**:
+
+"Encontre uma posição confortável... feche os olhos... respire profundamente...
+
+Com a permissão dos Protetores, convide um Exilado para vir à sua consciência... pode ser uma Parte que carrega tristeza, vergonha ou medo...
+
+Onde você sente essa Parte em seu corpo?... que idade ela tem?... que imagem ela tem?...
+
+A partir do seu Self, que é um lugar de amor e compaixão, aproxime-se dessa Parte...
+
+Deixe-a saber que você está aqui para ela, que você a vê e a ouve...
+
+Pergunte a ela: 'O que aconteceu com você? Que dor você carrega?'...
+
+Apenas testemunhe a dor dela... sem tentar consertar, apenas estar presente...
+
+Agora, pergunte: 'Você está pronto para liberar essa carga?'...
+
+Se a resposta for sim, convide o Exilado a visualizar a liberação dessa carga... pode ser como uma nuvem escura se dissipando, ou um peso sendo entregue a um rio que o leva embora...
+
+Observe a Parte se sentir mais leve, mais livre...
+
+Agora, o Self pode convidar novas qualidades para essa Parte... talvez paz, alegria, segurança, valor...
+
+Veja essa Parte se transformando, se sentindo amada e segura...
+
+Acolha essa Parte de volta ao seu sistema, agora curada e integrada...
+
+Quando estiver pronto, traga sua atenção de volta à sua respiração e, lentamente, abra os olhos."
   `;
 
   const orientacoesContent = `
@@ -145,23 +292,23 @@ Quando estiver pronto, traga sua atenção de volta à sua respiração e, lenta
 
 Após as práticas, é importante manter a consciência das Partes em sua vida diária:
 
-**Diário de Partes**: Mantenha um registro das Partes que surgem, suas funções, emoções e interações com o Self.
+**Diário de Partes**: Mantenha um registro das Partes que surgem, suas funções, emoções e interações com o Self. Isso ajuda a aumentar a consciência e a familiaridade com o sistema interno.
 
-**Check-in Diário**: Faça pequenos check-ins consigo mesmo ao longo do dia, perguntando: "Que Parte está ativa em mim agora? O que ela precisa?"
+**Check-in Diário**: Faça pequenos check-ins consigo mesmo ao longo do dia, perguntando: "Que Parte está ativa em mim agora? O que ela precisa?" Isso fortalece a Self-liderança e a capacidade de observar as Partes sem se misturar a elas.
 
 ### Validar Emoções
 
 A validação é fundamental para o processo de cura:
 
-**Auto-Compaixão**: Pratique a auto-compaixão em relação às suas Partes e às emoções que elas carregam. Lembre-se de que todas as Partes têm uma intenção positiva.
+**Auto-Compaixão**: Pratique a auto-compaixão em relação às suas Partes e às emoções que elas carregam. Lembre-se de que todas as Partes têm uma intenção positiva, mesmo que suas ações sejam problemáticas.
 
-**Normalização**: Normalize a experiência de ter Partes e emoções intensas. Isso é uma parte natural da experiência humana.
+**Normalização**: Normalize a experiência de ter Partes e emoções intensas. Isso é uma parte natural da experiência humana. Não há nada de errado em ter Partes; o objetivo é harmonizá-las.
 
 ### Manter a Conexão com o Self
 
-**Práticas de Mindfulness**: Dedique alguns minutos diários à meditação ou mindfulness para fortalecer a conexão com o Self.
+**Práticas de Mindfulness**: Dedique alguns minutos diários à meditação ou mindfulness para fortalecer a conexão com o Self. Mesmo 5-10 minutos por dia podem fazer uma grande diferença.
 
-**Atividades que Nutrem o Self**: Identifique atividades que o ajudam a se sentir mais conectado ao seu Self (natureza, hobbies criativos, exercícios).
+**Atividades que Nutrem o Self**: Identifique atividades que o ajudam a se sentir mais conectado ao seu Self (natureza, hobbies criativos, exercícios, tempo com pessoas queridas).
 
 **Busca de Apoio**: Não hesite em buscar apoio profissional quando necessário, especialmente ao lidar com Exilados que carregam traumas profundos.
   `;
@@ -169,73 +316,71 @@ A validação é fundamental para o processo de cura:
   const estudosCasoContent = `
 ## Estudos de Caso: Aplicação Prática do IFS
 
-Estes estudos de caso ilustram como o modelo IFS pode ser aplicado em situações clínicas reais, mostrando o processo de identificação de Partes, construção de segurança e cura de Exilados.
+Estes estudos de caso ilustram como o modelo IFS pode ser aplicado em situações clínicas reais.
 
 ### Caso 1: A Perfeccionista com Ansiedade Crônica
 
 **Apresentação do Cliente:**
-Mariana, 32 anos, procura terapia relatando ansiedade crônica, insônia e sensação constante de inadequação. Ela trabalha como executiva e relata que nunca consegue relaxar, sempre encontrando algo que precisa ser melhorado.
+Mariana, 32 anos, procura terapia relatando ansiedade crônica, insônia e sensação constante de inadequação. Ela trabalha como executiva e relata que nunca consegue relaxar.
 
 **Identificação das Partes:**
-- **Gerente Perfeccionista**: Mantém Mariana em constante vigilância, exigindo excelência em tudo. Tem medo de que se ela relaxar, algo importante será negligenciado.
-- **Bombeiro Compulsivo**: Quando a ansiedade fica insuportável, a Parte a leva a compras impulsivas ou consumo excessivo de álcool para aliviar a tensão.
-- **Exilado Ferido**: Uma Parte jovem que carrega a crença de que ela só é valiosa se for perfeita, originária de críticas paternas na infância.
+- **Gerente Perfeccionista**: Mantém Mariana em constante vigilância, exigindo excelência em tudo.
+- **Bombeiro Compulsivo**: Quando a ansiedade fica insuportável, a Parte a leva a compras impulsivas.
+- **Exilado Ferido**: Uma Parte jovem que carrega a crença de que ela só é valiosa se for perfeita.
 
 **Processo Terapêutico:**
-1. **Grounding e Segurança**: Iniciamos com exercícios de respiração consciente para que Mariana pudesse acessar o Self.
-2. **Diálogo com o Gerente**: Mariana reconheceu a intenção positiva do Gerente (protegê-la de rejeição) e começou a dialogar com ele.
-3. **Unburdening do Exilado**: Após construir confiança com o Gerente, Mariana pôde se aproximar do Exilado e reconhecer que sua intenção positiva não era ser perfeita, mas ser amada.
-4. **Integração**: O Gerente concordou em relaxar um pouco, permitindo que Mariana desfrutasse de momentos de descanso sem culpa.
+1. **Grounding e Segurança**: Iniciamos com exercícios de respiração consciente.
+2. **Diálogo com o Gerente**: Mariana reconheceu a intenção positiva do Gerente.
+3. **Unburdening do Exilado**: Mariana pôde se aproximar do Exilado e reconhecer sua verdadeira necessidade.
+4. **Integração**: O Gerente concordou em relaxar um pouco.
 
 **Resultado:**
-Mariana relata melhora significativa na ansiedade, conseguindo dormir melhor e tendo momentos de genuína alegria. O Gerente agora trabalha com o Self em vez de contra ele.
+Mariana relata melhora significativa na ansiedade e consegue dormir melhor.
 
 ### Caso 2: O Homem com Raiva Explosiva
 
 **Apresentação do Cliente:**
-Carlos, 45 anos, é encaminhado para terapia após um episódio de raiva no trabalho. Ele relata dificuldade em controlar explosões emocionais, especialmente quando se sente desrespeitado.
+Carlos, 45 anos, é encaminhado para terapia após um episódio de raiva no trabalho.
 
 **Identificação das Partes:**
-- **Gerente Vigilante**: Monitora constantemente por sinais de desrespeito e injustiça, mantendo Carlos em estado de alerta.
-- **Bombeiro Explosivo**: Quando o Gerente detecta uma ameaça, o Bombeiro explode em raiva, frequentemente prejudicando relacionamentos.
-- **Exilado Humilhado**: Uma Parte que carrega a memória de humilhação vivida na adolescência, quando era constantemente criticado pelo pai.
+- **Gerente Vigilante**: Monitora constantemente por sinais de desrespeito.
+- **Bombeiro Explosivo**: Quando o Gerente detecta uma ameaça, o Bombeiro explode em raiva.
+- **Exilado Humilhado**: Uma Parte que carrega a memória de humilhação vivida na adolescência.
 
 **Processo Terapêutico:**
-1. **Construindo Confiança**: Carlos inicialmente resistia, mas através de exercícios de unblending, começou a observar a raiva como uma Parte, não como sua identidade.
-2. **Diálogo com o Bombeiro**: Reconhecemos que o Bombeiro estava tentando protegê-lo da humilhação, mas de forma extrema.
-3. **Acesso ao Exilado**: Com permissão do Bombeiro, Carlos pôde se aproximar do Exilado e reconhecer a dor antiga.
-4. **Reparenting**: O Self de Carlos começou a oferecer ao Exilado a validação e o respeito que nunca recebeu, permitindo que o Bombeiro relaxasse.
+1. **Construindo Confiança**: Carlos começou a observar a raiva como uma Parte.
+2. **Diálogo com o Bombeiro**: Reconhecemos que o Bombeiro estava tentando protegê-lo.
+3. **Acesso ao Exilado**: Carlos pôde se aproximar do Exilado e reconhecer a dor antiga.
+4. **Reparenting**: O Self de Carlos começou a oferecer validação ao Exilado.
 
 **Resultado:**
-Carlos desenvolveu maior consciência de seus gatilhos e consegue agora pausar antes de explodir. Seus relacionamentos melhoraram significativamente.
+Carlos desenvolveu maior consciência de seus gatilhos e consegue agora pausar antes de explodir.
 
 ### Caso 3: A Mulher com Comportamento Compulsivo
 
 **Apresentação do Cliente:**
-Ana, 28 anos, procura terapia por comportamento compulsivo de compras e comer em excesso. Ela relata que esses comportamentos ocorrem principalmente quando se sente sozinha ou rejeitada.
+Ana, 28 anos, procura terapia por comportamento compulsivo de compras e comer em excesso.
 
 **Identificação das Partes:**
-- **Gerente Controlador**: Tenta manter Ana segura através de planejamento obsessivo e controle de relacionamentos.
-- **Bombeiro Adictivo**: Quando a solidão se torna insuportável, o Bombeiro a leva a compras ou comida para adormecer a dor.
-- **Exilado Abandonado**: Uma Parte que carrega o trauma de abandono vivido na infância, quando seus pais se divorciaram.
+- **Gerente Controlador**: Tenta manter Ana segura através de planejamento obsessivo.
+- **Bombeiro Adictivo**: Quando a solidão se torna insuportável, o Bombeiro a leva a compras.
+- **Exilado Abandonado**: Uma Parte que carrega o trauma de abandono da infância.
 
 **Processo Terapêutico:**
-1. **Identificação do Padrão**: Ana reconheceu que o comportamento compulsivo era uma tentativa de lidar com a dor do Exilado.
-2. **Diálogo com o Bombeiro**: Através de curiosidade e compaixão, Ana pôde agradecer ao Bombeiro por tentar ajudá-la, mas reconhecer que havia formas mais saudáveis.
-3. **Cura do Exilado**: Ana pôde se aproximar do Exilado Abandonado e oferecer a presença e o cuidado que ela sempre desejou.
-4. **Novos Recursos**: O Self de Ana desenvolveu capacidades de auto-cuidado que não envolviam comportamentos compulsivos.
+1. **Identificação do Padrão**: Ana reconheceu que o comportamento compulsivo era uma tentativa de lidar com a dor.
+2. **Diálogo com o Bombeiro**: Ana pôde agradecer ao Bombeiro por tentar ajudá-la.
+3. **Cura do Exilado**: Ana pôde oferecer a presença e o cuidado que ela sempre desejou.
+4. **Novos Recursos**: O Self de Ana desenvolveu capacidades de auto-cuidado mais saudáveis.
 
 **Resultado:**
-Ana relata diminuição significativa nos comportamentos compulsivos e maior capacidade de estar sozinha sem desconforto extremo. Ela desenvolveu relacionamentos mais saudáveis.
+Ana relata diminuição significativa nos comportamentos compulsivos.
 
 ### Lições Aprendidas
-
-Estes casos ilustram princípios-chave do IFS:
 
 1. **Todas as Partes têm Intenção Positiva**: Mesmo comportamentos destrutivos são tentativas de proteção.
 2. **O Acesso ao Self é Fundamental**: Quando o cliente consegue acessar o Self, a cura se torna possível.
 3. **Segurança é Essencial**: Construir confiança com os Protetores antes de abordar Exilados é crucial.
-4. **A Compaixão Transforma**: Quando as Partes se sentem compreendidas e validadas, elas naturalmente relaxam de seus papéis extremos.
+4. **A Compaixão Transforma**: Quando as Partes se sentem compreendidas, elas naturalmente relaxam.
 5. **Integração é o Objetivo**: O objetivo não é eliminar Partes, mas harmonizá-las sob a liderança do Self.
   `;
 
@@ -264,7 +409,7 @@ Estes casos ilustram princípios-chave do IFS:
             Explore o Modelo IFS com Profundidade e Compaixão
           </h2>
           <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-            Um guia prático e abrangente sobre Internal Family Systems para psicólogos experientes, com exercícios, meditações e orientações para sua prática clínica.
+            Um guia prático e abrangente sobre Internal Family Systems para psicólogos experientes, com exercícios expandidos, meditações e orientações para sua prática clínica.
           </p>
           <div className="flex gap-4 justify-center flex-wrap">
             <Button size="lg" className="bg-blue-600 hover:bg-blue-700">
@@ -325,9 +470,9 @@ Estes casos ilustram princípios-chave do IFS:
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <Zap className="w-5 h-5 text-blue-600" />
-                  Exercícios Práticos
+                  Exercícios Práticos Expandidos
                 </CardTitle>
-                <CardDescription>Técnicas para aplicar em sua prática</CardDescription>
+                <CardDescription>10 técnicas completas com explicações detalhadas para sua prática</CardDescription>
               </CardHeader>
               <CardContent className="prose prose-sm max-w-none">
                 <Streamdown>{exerciciosContent}</Streamdown>
@@ -342,7 +487,7 @@ Estes casos ilustram princípios-chave do IFS:
                   <Heart className="w-5 h-5 text-blue-600" />
                   Meditações Guiadas
                 </CardTitle>
-                <CardDescription>Scripts para facilitar a conexão com o Self e as Partes</CardDescription>
+                <CardDescription>Scripts completos para facilitar a conexão com o Self e as Partes</CardDescription>
               </CardHeader>
               <CardContent className="prose prose-sm max-w-none">
                 <Streamdown>{meditacoesContent}</Streamdown>
@@ -412,7 +557,7 @@ Estes casos ilustram princípios-chave do IFS:
               <CardTitle>Pronto para Usar</CardTitle>
             </CardHeader>
             <CardContent>
-              <p className="text-slate-600">Exercícios e meditações prontos para aplicar em suas sessões terapêuticas.</p>
+              <p className="text-slate-600">10 exercícios e meditações prontos para aplicar em suas sessões terapêuticas.</p>
             </CardContent>
           </Card>
         </div>
